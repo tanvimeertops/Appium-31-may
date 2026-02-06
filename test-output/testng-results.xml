@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-27T11:24:44 IST" name="Default suite" finished-at="2026-01-27T11:26:01 IST" duration-ms="76722">
+    <groups>
+    </groups>
+    <test started-at="2026-01-27T11:24:44 IST" name="Default test" finished-at="2026-01-27T11:26:01 IST" duration-ms="76722">
+      <class name="com.apm.ScrollDemo">
+        <test-method is-config="true" signature="base()[pri:0, instance:com.apm.ScrollDemo@6b927fb]" started-at="2026-01-27T11:24:44 IST" name="base" finished-at="2026-01-27T11:25:34 IST" duration-ms="49918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- base -->
+        <test-method signature="scroll()[pri:0, instance:com.apm.ScrollDemo@6b927fb]" started-at="2026-01-27T11:25:34 IST" name="scroll" finished-at="2026-01-27T11:25:56 IST" duration-ms="22603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- scroll -->
+        <test-method is-config="true" signature="close()[pri:0, instance:com.apm.ScrollDemo@6b927fb]" started-at="2026-01-27T11:25:56 IST" name="close" finished-at="2026-01-27T11:26:01 IST" duration-ms="4117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- com.apm.ScrollDemo -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
